@@ -82,7 +82,6 @@
 </head>
 <body>
 
-<!-- Navbar -->
 <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
   <div class="container">
     <a class="navbar-brand fw-bold" href="#">Akidah Akhlak</a>
@@ -100,7 +99,6 @@
   </div>
 </nav>
 
-<!-- Hero Section -->
 <section id="hero" class="hero">
   <div class="hero-content">
     <h1>Mari Belajar Sikap Jujur dan Amanah</h1>
@@ -109,7 +107,6 @@
   </div>
 </section>
 
-<!-- Materi Section -->
 <section id="materi" class="container py-5">
   <h2 class="section-title">Materi Pembelajaran</h2>
   
@@ -149,7 +146,6 @@
           <li>Bersikap terbuka dan tidak menipu.</li>
         </ul>
         <div class="text-center mt-3">
-          <!-- 🎥 Link YouTube sudah diperbarui -->
           <iframe width="560" height="315"
           src="https://www.youtube.com/embed/A70P0UEhpvs?si=dsBiepHemWGPag-C"
           title="YouTube video player" frameborder="0"
@@ -173,7 +169,6 @@
   </div>
 </section>
 
-<!-- Kuis Section -->
 <section id="kuis" class="container py-5">
   <h2 class="section-title">Kuis Interaktif</h2>
   <div class="card p-4">
@@ -186,7 +181,6 @@
   </div>
 </section>
 
-<!-- Tentang Section -->
 <section id="tentang" class="container py-5">
   <h2 class="section-title">Tentang Media</h2>
   <div class="card p-4">
@@ -196,9 +190,8 @@
   </div>
 </section>
 
-<!-- Footer -->
 <footer>
-  <p>© 2025 Media Akidah Akhlak Interaktif | Belajar dengan Hati 💫</p>
+  <p>© 2025 Media Akidah Akhlak Interaktif | Belajar dengan Hati</p>
 </footer>
 
 <!-- Bootstrap JS -->
@@ -234,16 +227,16 @@ function loadQuestion() {
 function checkAnswer(selected) {
   if (selected === quizData[currentQuestion].answer) {
     score++;
-    alert("✅ Jawaban benar!");
+    alert("Jawaban benar!");
   } else {
-    alert("❌ Jawaban salah!");
+    alert("Jawaban salah!");
   }
   currentQuestion++;
   if (currentQuestion < quizData.length) {
     loadQuestion();
   } else {
     document.getElementById("quiz-container").innerHTML =
-      `<h5 class="text-success">🎉 Kuis Selesai!</h5>
+      `<h5 class="text-success">Kuis Selesai!</h5>
        <p>Skor Anda: <b>${score}</b> dari ${quizData.length}</p>
        <button class="btn btn-outline-success mt-3" onclick="restartQuiz()">Ulangi Kuis</button>`;
   }
